@@ -5,3 +5,10 @@ draft/fix iteration Prompt: "Draft a Stage 2 FX hedge spec from my Stage 1 memo 
 AI-assisted, spec-driven
 Prompt: "Build the workbook specified in my Stage 2 spec, following the Stage 3 build contract exactly (10 named ranges, formulas-only, cover/legend/inputs/per-hedge tabs, sensitivity + chart, validation checks live)."
 Iteration: audit found table headers shared the same gray fill as named outputs, diluting the Legend/Key color contract — fixed by introducing a separate header color and reserving gray strictly for true outputs. Confirmed via a live recalculation test that the sensitivity grid updates correctly when inputs change.
+
+*Stage 4 — Market Data + Population 
+Prompt: "Retrieve live EURUSD spot, 1-year USD and EUR rates, and a live or CIP-implied 1-year forward as of today. Populate the Stage 3 workbook's named-range input cells with the live values, document sources and timestamps, re-run the validation checks, and cross-check against the FX Hedging Lab." 
+What the AI did:
+Retrieved S0_in (Investing.com), R_USD (FRED DGS1), and R_FC (TradingEconomics, Germany 12-Month Bubill) as of 2026-08-11, with sources and timestamps recorded.
+No live 1-year EURUSD outright forward was available on free sources, so F0_in was computed as CIP-implied per the assignment's formula.
+Populated all live values through the Inputs tab's named-range input cells only.
