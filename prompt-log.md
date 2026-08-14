@@ -12,3 +12,6 @@ What the AI did:
 Retrieved S0_in (Investing.com), R_USD (FRED DGS1), and R_FC (TradingEconomics, Germany 12-Month Bubill) as of 2026-08-11, with sources and timestamps recorded.
 No live 1-year EURUSD outright forward was available on free sources, so F0_in was computed as CIP-implied per the assignment's formula.
 Populated all live values through the Inputs tab's named-range input cells only.
+
+*Stage 5 - LLM Analysis &amp; Validation: 
+Here is my FX hedge model specification and market-data memo. Using only these two documents, compute all hedge outcomes (forward, money-market, put, call, unhedged) across the sensitivity range, and recommend a hedging strategy.
